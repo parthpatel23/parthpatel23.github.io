@@ -97,7 +97,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   box-shadow: 0 30px 60px rgba(0,0,0,.5);
   overflow: visible;
 }
-.hero-card img { position: absolute; left: 50%; bottom: 0; width: 87%; transform: translateX(-50%); border-bottom-left-radius: var(--radius); border-bottom-right-radius: var(--radius); height: 94%; object-fit: cover; object-position: top; }
+.hero-clip { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; }
+.hero-card img { position: absolute; left: 50%; bottom: 0; width: 87%; transform: translateX(-50%); height: 94%; object-fit: cover; object-position: top; }
 .hi-bubble {
   position: absolute; left: -36px; bottom: 48px;
   width: 112px; height: 112px; border-radius: 50%;
