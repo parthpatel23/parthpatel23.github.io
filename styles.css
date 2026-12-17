@@ -207,6 +207,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .pill { background: var(--lime); color: #000; font-weight: 600; font-size: 14px; padding: 10px 20px; border-radius: 999px; }
 .show-caption h3 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 7vw, 96px); line-height: 1; }
 .show-caption p { max-width: 560px; color: rgba(245,245,240,.82); font-size: 18px; }
+.show-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
 
 /* ============ Services ============ */
 .services { display: grid; grid-template-columns: 1fr 500px; gap: 80px; align-items: center; padding: 80px var(--pad) 140px; max-width: 1440px; margin: 0 auto; }
